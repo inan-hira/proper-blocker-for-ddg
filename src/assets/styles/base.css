@@ -1,0 +1,80 @@
+:root {
+	--c-border: #cfcfcf;
+	--c-surface: #f9f9f9;
+	--c-highlight: var(--c-surface);
+	--c-copy: #333333;
+	--c-primary: #0061ee;
+	--c-primary-copy: var(--c-surface);
+	--c-muted: #5b5b66;
+	--c-success-bg: #e3fff3;
+	--c-success-border: #2ac3a2;
+	--c-error-bg: #fff0f5;
+	--c-error-border: #c50042;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+@media (max-width: 36rem) {
+	section {
+		padding: 1rem;
+	}
+}
+
+/* Touch Screens */
+/* Offers more comfortable tapping targets. */
+@media (pointer: coarse) {
+	input,
+	button {
+		min-height: 44px;
+	}
+}
+
+
+:focus-visible {
+	outline: 2px solid var(--c-primary);
+	outline-offset: 1px;
+}
+
+/* Utility classes */
+.muted,
+.help {
+	color: var(--c-muted);
+}
+
+.visually-hidden {
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+[hidden] {
+	display: none !important;
+}
+
+/* Messages */
+
+.messages {
+	border-radius: var(--r-small);
+	border-style: solid;
+	border-width: 2px;
+	margin-block: 0 1rem;
+	overflow-wrap: anywhere;
+	padding: 0.5rem 0.75rem;
+	white-space: pre-line;
+}
+
+.message-success {
+	background-color: var(--c-success-bg);
+	border-color: var(--c-success-border);
+}
+
+.message-error {
+	background-color: var(--c-error-bg);
+	border-color: var(--c-error-border);
+}

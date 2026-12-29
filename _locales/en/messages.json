@@ -1,0 +1,104 @@
+{
+	"addonName": {
+		"message": "Proper Blocker for DuckDuckGo"
+	},
+	"addonDescription": {
+		"message": "Why stop at 5? Hide results for more unwanted sites in DuckDuckGo searches."
+	},
+	"locale": {
+		"message": "en"
+	},
+	"localeDir": {
+		"message": "ltr"
+	},
+	"errorGenericMessage": {
+		"message": "Something went wrong: $ERROR$",
+		"placeholders": {
+			"error": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorExistsMessage": {
+		"message": "Hostname \"$HOSTNAME$\" is already hidden.",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorInvalidMessage": {
+		"message": "Invalid value \"$ERROR$\"",
+		"placeholders": {
+			"error": {
+				"content": "$1"
+			}
+		}
+	},
+	"menusHideSiteMenuText": {
+		"message": "Hide this site from search results"
+	},
+	"menusAddonOptionsMenuText": {
+		"message": "Proper Blocker for DuckDuckGo options"
+	},
+	"optionsPageTitle": {
+		"message": "Proper Blocker for DuckDuckGo: Options"
+	},
+	"optionsPageAddHeading": {
+		"message": "Add site"
+	},
+	"optionsPageHostnameLabel": {
+		"message": "Hostname"
+	},
+	"optionsPageHostnameHelp": {
+		"message": "Enter a domain name to hide. The subdomains are hidden too, for example, example.com hides results for blog.example.com as well."
+	},
+	"optionsPageAddSiteSubmitLabel": {
+		"message": "Add Site"
+	},
+	"optionsPageAddSiteSuccessMessage": {
+		"message": "The site $HOSTNAME$ is now hidden.",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	},
+	
+	"optionsPageHostsHeading": {
+		"message": "Hidden sites"
+	},
+	"optionsPageHostsDescription": {
+		"message": "Results from these sites, and their subdomains, are hidden in DuckDuckGo searches."
+	},
+	"optionsPageHostsEmptyState": {
+		"message": "You aren't hiding any sites. Add one above."
+	},
+	"optionsPageHostsTotalText": {
+		"message": "Total: $TOTAL$",
+		"placeholders": {
+			"total": {
+				"content": "$1"
+			}
+		}
+	},
+	"optionsPageHostsRemoveMessage": {
+		"message": "$HOSTNAME$ has been removed and no longer hidden in the search results.",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	},
+	"optionsPageHostsActionsLabel": {
+		"message": "Actions"
+	},
+	"optionsPageHostsRemoveTitle": {
+		"message": "Stop hiding $HOSTNAME$",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	}
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1"/>
+	<title></title>
+	<link rel="stylesheet" href="../assets/styles/base.css">
+	<link rel="stylesheet" href="options.css">
+	<script src="options.js" type="module"></script>
+</head>
+<body>
+<main id="pbfddgOptions">
+	<h1 data-i18n="optionsPageTitle"></h1>
+
+	<section id="addSection">
+		<h2 id="addHeading" data-i18n="optionsPageAddHeading"></h2>
+		<div class="messages" role="status" aria-live="polite" hidden></div>
+		<form id="addForm">
+			<div class="form-control">
+				<label for="hostname" data-i18n="optionsPageHostnameLabel"></label>
+				<input type="text" name="hostname" id="hostname" required autocomplete="off" spellcheck="off" placeholder="example.com" aria-describedby="hostnameHelp">
+				<p class="help" id="hostnameHelp" data-i18n="optionsPageHostnameHelp"></p>
+			</div>
+			<div class="form-actions">
+				<button type="submit" class="button primary" data-i18n="optionsPageAddSiteSubmitLabel"></button>
+			</div>
+
+		</form>
+	</section>
+
+	<section id="hostsSection">
+		<h2 id="hostsHeading" tabindex="-1" data-i18n="optionsPageHostsHeading"></h2>
+		<p id="hostsCount" class="help" role="status"></p>
+		<p id="hostsDescription"></p>
+		<div class="messages" role="status" aria-live="polite" hidden></div>
+		<table id="hostsTable" aria-labelledby="hostsHeading" hidden>
+			<thead>
+				<tr>
+					<th scope="col" data-i18n="optionsPageHostnameLabel"></th>
+					<th scope="col"><span class="visually-hidden" data-i18n="optionsPageHostsActionsLabel"></span></th>
+				</tr>
+			</thead>
+			<tbody id="hosts"></tbody>
+		</table>
+	</section>
+
+	<template id="hostRow">
+		<tr>
+			<td class="hostname"></td>
+			<td><button data-action="removeHost">&times;</button></td>
+		</tr>
+	</template>
+</main>
+</body>
+</html>

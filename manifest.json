@@ -1,0 +1,48 @@
+{
+  "manifest_version": 2,
+  "name": "__MSG_addonName__",
+  "version": "1.0.0",
+  "description": "__MSG_addonDescription__",
+	"default_locale": "en",
+	"icons": {
+		"32": "src/assets/images/icon.svg",
+		"64": "src/assets/images/icon.svg",
+		"128": "src/assets/images/icon.svg"
+	},
+	"browser_specific_settings": {
+    "gecko": {
+      "id": "proper-blocker-for-duckduckgo@webext.na.hn",
+			"strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+
+  "permissions": [
+		"menus",
+		"storage"
+	],
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.duckduckgo.com/*"],
+      "run_at": "document_start",
+			"js": ["src/content/loader.js"],
+			"css": ["src/content/content.css"]
+    }
+  ],
+
+	"web_accessible_resources": ["src/content/main.js", "src/lib/*.js"],
+
+  "options_ui": {
+    "page": "src/options/options.html",
+    "open_in_tab": true
+  },
+
+	"background": {
+		"scripts": ["src/background/background.js"],
+		"persistent": false,
+		"type": "module"
+	}
+}

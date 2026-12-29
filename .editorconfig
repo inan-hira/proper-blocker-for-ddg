@@ -1,0 +1,13 @@
+[*]
+charset = utf-8
+indent_size = 2
+indent_style = tab
+insert_final_newline = true
+tab_width = 2
+
+[*.md]
+ij_markdown_wrap_text_if_long = true
+ij_visual_guides = 80
+ij_wrap_on_typing = true
+max_line_length = 80
+trim_trailing_whitespace = false

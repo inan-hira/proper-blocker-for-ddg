@@ -1,0 +1,104 @@
+{
+	"addonName": {
+		"message": "DuckDuckGo İçin Doğru Düzgün Engelleyici"
+	},
+	"addonDescription": {
+		"message": "Neden 5 sonuçla yetinesin? DuckDuckGo aramalarında daha fazla istenmeyen siteyi engelleyebilirsin."
+	},
+	"locale": {
+		"message": "tr"
+	},
+	"localeDir": {
+		"message": "ltr"
+	},
+	"errorGenericMessage": {
+		"message": "Bir hata oluştu: $ERROR$",
+		"placeholders": {
+			"error": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorExistsMessage": {
+		"message": "\"$HOSTNAME$\" alanadı zaten engelleniyor.",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorInvalidMessage": {
+		"message": "Geçersiz bir değer \"$ERROR$\"",
+		"placeholders": {
+			"error": {
+				"content": "$1"
+			}
+		}
+	},
+	"menusHideSiteMenuText": {
+		"message": "Bu siteyi arama sonuçlarında engelle"
+	},
+	"menusAddonOptionsMenuText": {
+		"message": "DuckDuckGo İçin Doğru Düzgün Engelleyici ayarları"
+	},
+	"optionsPageTitle": {
+		"message": "DuckDuckGo İçin Doğru Düzgün Engelleyici: Ayarlar"
+	},
+	"optionsPageAddHeading": {
+		"message": "Site ekle"
+	},
+	"optionsPageHostnameLabel": {
+		"message": "Alanadı"
+	},
+	"optionsPageHostnameHelp": {
+		"message": "Engellenecek alanadını gir. Alt alanadları da gizlenir, örneğin example.com alanadı blog.example.com alanadını da engeller."
+	},
+	"optionsPageAddSiteSubmitLabel": {
+		"message": "Site Ekle"
+	},
+	"optionsPageAddSiteSuccessMessage": {
+		"message": "$HOSTNAME$ alanadı bundan sonra engellenecek.\n",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	},
+	
+	"optionsPageHostsHeading": {
+		"message": "Engellenen siteler"
+	},
+	"optionsPageHostsDescription": {
+		"message": "Aşağıdaki siteler ve alt alanadları DuckDuckGo arama sonuçlarında engelleniyor."
+	},
+	"optionsPageHostsEmptyState": {
+		"message": "Hiçbir siteyi engellemiyorsun. Yukarıdan bir tane ekleyebilirsin"
+	},
+	"optionsPageHostsTotalText": {
+		"message": "Toplam: $TOTAL$",
+		"placeholders": {
+			"total": {
+				"content": "$1"
+			}
+		}
+	},
+	"optionsPageHostsRemoveMessage": {
+		"message": "$HOSTNAME$ ayarlardan silindi ve artık arama sonuçlarında engellenmeyecek.",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	},
+	"optionsPageHostsActionsLabel": {
+		"message": "Eylemler"
+	},
+	"optionsPageHostsRemoveTitle": {
+		"message": "$HOSTNAME$ alanadını artık engelleme",
+		"placeholders": {
+			"hostname": {
+				"content": "$1"
+			}
+		}
+	}
+}

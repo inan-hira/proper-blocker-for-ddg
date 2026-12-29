@@ -1,0 +1,27 @@
+{
+  "name": "proper-blocker-for-ddg",
+  "version": "1.0.0",
+  "description": "Why stop at 5? Hide results for more unwanted sites in DuckDuckGo searches. ",
+  "keywords": [
+    "firefox",
+    "chrome",
+    "browser-addon",
+    "browser-extension",
+    "web-extension",
+    "search-results",
+    "duckduckgo"
+  ],
+  "license": " GPL-3.0-or-later",
+  "author": "Inan Hira",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "./node_modules/.bin/web-ext run --browser-console",
+		"lint": "./node_modules/.bin/web-ext lint",
+		"build:firefox": "./node_modules/.bin/web-ext build --overwrite-dest"
+  },
+  "devDependencies": {
+    "web-ext": "^10.10.0"
+  }
+}
